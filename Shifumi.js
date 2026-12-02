@@ -24,15 +24,28 @@ console.log(signesordi)
 
 let jouer=prompt("entrer ce que vous voulez jouer")
 
-if (jouer=papier&&signeordi=cailloux) {
+if (jouer==="papier"&& signeordi==="cailloux") {
 alerte("bravo, tu as gagner")
 }
-else(jouer=papier&&signeordi=papier) {
+else(jouer==="papier"&&signeordi==="papier") {
     alerte("EGALITER!")
 }
-else(jouer=papier&&signeordi=ciseaux) {
+else(jouer==="papier"&&signeordi==="ciseaux") {
     alerte("Mince, tu as perdue")
 }
 
+if(jouer==="pierre"&&signeordi==="ciseaux"){
+    alerte("bravo tu as gagner")
+}
+
+else(jouer==="pierre"&&signeordi==="feuille"){
+    alerte("Mince tu as perdue")
+}
+
+else(jouer==="pierre"&&&signeordi==="pierre"){
+    alerte("EGALITER")
+}
+
+if
 
 
